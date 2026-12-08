@@ -1,3 +1,5 @@
-// تنظیمات Next.js
-/** @type {import('next').NextConfig} */
-module.exports = { reactStrictMode: true };
+module.exports = {
+  output: "export",
+  images: { unoptimized: true },
+  trailingSlash: true,
+};
